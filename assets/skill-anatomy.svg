@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="Anatomy of a Claude Skill">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f1220"/>
+      <stop offset="100%" stop-color="#141935"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="620" fill="url(#bg2)"/>
+
+  <text x="600" y="50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#f5f7fb">Anatomy of a Claude Skill</text>
+  <text x="600" y="74" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8892b5">One folder. One SKILL.md. Optional references and assets.</text>
+
+  <!-- Folder box -->
+  <g transform="translate(80,120)" font-family="Courier New, monospace">
+    <rect x="0" y="0" width="420" height="420" rx="12" fill="#191f3d" stroke="url(#accent2)" stroke-width="2"/>
+    <text x="20" y="36" font-size="15" fill="#f97316" font-weight="700">&#128193; skill-name/</text>
+
+    <g font-size="13" fill="#cdd5f0">
+      <text x="40" y="74">&#9500;&#9472;&#9472; SKILL.md</text>
+      <text x="200" y="74" fill="#8892b5">&#8592; required entry point</text>
+
+      <text x="40" y="112">&#9500;&#9472;&#9472; references/</text>
+      <text x="200" y="112" fill="#8892b5">&#8592; loaded on demand</text>
+      <text x="60" y="134" fill="#a6b0cf">&#9500;&#9472; scoring-rubric.md</text>
+      <text x="60" y="154" fill="#a6b0cf">&#9492;&#9472; failure-modes.md</text>
+
+      <text x="40" y="192">&#9492;&#9472;&#9472; assets/</text>
+      <text x="200" y="192" fill="#8892b5">&#8592; examples &amp; templates</text>
+      <text x="60" y="214" fill="#a6b0cf">&#9500;&#9472; example-input.md</text>
+      <text x="60" y="234" fill="#a6b0cf">&#9492;&#9472; example-output.md</text>
+    </g>
+
+    <line x1="20" y1="270" x2="400" y2="270" stroke="#2a3360" stroke-dasharray="4 4"/>
+
+    <text x="20" y="298" font-size="14" fill="#f5f7fb" font-weight="700">SKILL.md structure</text>
+
+    <g font-size="12" fill="#cdd5f0">
+      <text x="20" y="324">---</text>
+      <text x="20" y="342">name: skill-name</text>
+      <text x="20" y="360">description: When and what this skill does.</text>
+      <text x="20" y="378">---</text>
+      <text x="20" y="400" fill="#f97316">&lt;task&gt;</text>
+      <text x="36" y="418">what the skill should do</text>
+      <text x="20" y="436" fill="#f97316">&lt;/task&gt;</text>
+    </g>
+
+    <text x="20" y="472" font-size="12" fill="#8892b5" font-style="italic">XML tags structure the prompt Claude sees.</text>
+  </g>
+
+  <!-- Right column: lifecycle -->
+  <g transform="translate(560,120)" font-family="Helvetica, Arial, sans-serif">
+    <text x="0" y="20" font-size="18" font-weight="700" fill="#f5f7fb">How Claude uses it</text>
+
+    <g font-size="13" fill="#cdd5f0">
+      <!-- step 1 -->
+      <g transform="translate(0,50)">
+        <circle cx="16" cy="16" r="16" fill="#1d2346" stroke="#f97316" stroke-width="2"/>
+        <text x="16" y="21" text-anchor="middle" fill="#f97316" font-weight="700">1</text>
+        <text x="48" y="14" font-weight="700" fill="#f5f7fb">Match on description</text>
+        <text x="48" y="32" fill="#a6b0cf">Claude reads the YAML description and decides whether</text>
+        <text x="48" y="48" fill="#a6b0cf">this skill fits the user&#39;s request.</text>
+      </g>
+
+      <!-- step 2 -->
+      <g transform="translate(0,130)">
+        <circle cx="16" cy="16" r="16" fill="#1d2346" stroke="#ec4899" stroke-width="2"/>
+        <text x="16" y="21" text-anchor="middle" fill="#ec4899" font-weight="700">2</text>
+        <text x="48" y="14" font-weight="700" fill="#f5f7fb">Load SKILL.md instructions</text>
+        <text x="48" y="32" fill="#a6b0cf">The body of SKILL.md becomes structured guidance:</text>
+        <text x="48" y="48" fill="#a6b0cf">task, context, rules, examples, output format.</text>
+      </g>
+
+      <!-- step 3 -->
+      <g transform="translate(0,210)">
+        <circle cx="16" cy="16" r="16" fill="#1d2346" stroke="#8b5cf6" stroke-width="2"/>
+        <text x="16" y="21" text-anchor="middle" fill="#8b5cf6" font-weight="700">3</text>
+        <text x="48" y="14" font-weight="700" fill="#f5f7fb">Pull references on demand</text>
+        <text x="48" y="32" fill="#a6b0cf">Rubrics, templates, and deeper playbooks are loaded only</text>
+        <text x="48" y="48" fill="#a6b0cf">when the skill&#39;s body instructs Claude to read them.</text>
+      </g>
+
+      <!-- step 4 -->
+      <g transform="translate(0,290)">
+        <circle cx="16" cy="16" r="16" fill="#1d2346" stroke="#22d3ee" stroke-width="2"/>
+        <text x="16" y="21" text-anchor="middle" fill="#22d3ee" font-weight="700">4</text>
+        <text x="48" y="14" font-weight="700" fill="#f5f7fb">Use assets as examples</text>
+        <text x="48" y="32" fill="#a6b0cf">Sample inputs and golden outputs anchor the format and</text>
+        <text x="48" y="48" fill="#a6b0cf">voice of Claude&#39;s response.</text>
+      </g>
+
+      <!-- step 5 -->
+      <g transform="translate(0,370)">
+        <circle cx="16" cy="16" r="16" fill="#1d2346" stroke="#34d399" stroke-width="2"/>
+        <text x="16" y="21" text-anchor="middle" fill="#34d399" font-weight="700">5</text>
+        <text x="48" y="14" font-weight="700" fill="#f5f7fb">Return a shaped output</text>
+        <text x="48" y="32" fill="#a6b0cf">Instead of improvising, Claude returns the exact shape</text>
+        <text x="48" y="48" fill="#a6b0cf">the skill declared in its output_format block.</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="600" y="595" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#7c87a8">
+    github.com/samislam2025/claude-skills-toolkit
+  </text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Claude Skills Toolkit">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e1424"/>
+      <stop offset="60%" stop-color="#171a35"/>
+      <stop offset="100%" stop-color="#2a1047"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="50%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <circle cx="980" cy="150" r="280" fill="url(#glow)"/>
+
+  <!-- Left accent bar -->
+  <rect x="60" y="70" width="6" height="160" rx="3" fill="url(#accent)"/>
+
+  <!-- Title -->
+  <text x="90" y="130" font-family="Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#f5f7fb" letter-spacing="-1">
+    Claude Skills Toolkit
+  </text>
+  <text x="90" y="172" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#b7bde0">
+    Production-Ready Skills for Knowledge Workers
+  </text>
+  <text x="90" y="212" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#8892b5" letter-spacing="2">
+    INSTALL &#183; ADAPT &#183; AUTOMATE
+  </text>
+
+  <!-- Right: stack of "skill cards" -->
+  <g transform="translate(820,60)" font-family="Helvetica, Arial, sans-serif">
+    <g transform="rotate(-6 150 90)">
+      <rect x="0" y="0" width="300" height="70" rx="10" fill="#1d2346" stroke="#f97316" stroke-width="1.5" opacity="0.85"/>
+      <text x="20" y="28" font-size="13" fill="#f97316" font-weight="700" letter-spacing="1">SKILL</text>
+      <text x="20" y="50" font-size="15" fill="#f5f7fb" font-weight="600">resume-evaluator</text>
+    </g>
+    <g transform="translate(0,90)">
+      <rect x="0" y="0" width="300" height="70" rx="10" fill="#1d2346" stroke="#ec4899" stroke-width="1.5"/>
+      <text x="20" y="28" font-size="13" fill="#ec4899" font-weight="700" letter-spacing="1">SKILL</text>
+      <text x="20" y="50" font-size="15" fill="#f5f7fb" font-weight="600">content-repurposer</text>
+    </g>
+    <g transform="translate(0,180) rotate(6 150 35)">
+      <rect x="0" y="0" width="300" height="70" rx="10" fill="#1d2346" stroke="#8b5cf6" stroke-width="1.5" opacity="0.9"/>
+      <text x="20" y="28" font-size="13" fill="#8b5cf6" font-weight="700" letter-spacing="1">SKILL</text>
+      <text x="20" y="50" font-size="15" fill="#f5f7fb" font-weight="600">restaurant-ops-analyzer</text>
+    </g>
+  </g>
+
+  <!-- Count chip -->
+  <g transform="translate(90,248)">
+    <rect x="0" y="-14" width="120" height="26" rx="13" fill="#1d2346" stroke="url(#accent)" stroke-width="1.5"/>
+    <text x="60" y="4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#f5f7fb" font-weight="700" letter-spacing="1">10 SKILLS INSIDE</text>
+  </g>
+</svg>
