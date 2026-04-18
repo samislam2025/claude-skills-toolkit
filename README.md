@@ -134,27 +134,9 @@ This toolkit is part of a three-repo portfolio on AI evaluation and prompt engin
 
 ## 👤 Author
 
-<table>
-<tr>
-<td width="140" align="center" valign="top">
-
-**Sayem Islam**
-
-</td>
-<td valign="top">
-
-**AI Evaluator & Prompt Specialist**
-
-15 years of operations experience feeding a career in AI evaluation, prompt engineering, and building tools that make Claude actually useful for non-engineers. This repo is the practical half of that work — the skills I actually use, shaped so you can use them too.
-
-📧 [sayem@aisecondacts.com](mailto:sayem@aisecondacts.com)
-🔗 [LinkedIn](https://www.linkedin.com/in/sayemmislam)
-🌐 [mysecondact.io](https://mysecondact.io/)
-🌐 [aicareerhubs.co](https://aicareerhubs.co/)
-
-</td>
-</tr>
-</table>
+|  |  |
+|:---:|:---|
+| <img src="https://github.com/samislam2025.png" width="150"/> | **Sayem Islam** <br> AI Evaluator & Prompt Specialist <br><br> 15 years of operations experience feeding a career in AI evaluation, prompt engineering, and building tools that make Claude actually useful for non-engineers. This repo is the practical half of that work — the skills I actually use, shaped so you can use them too. <br><br> 📧 [sayem@aisecondacts.com](mailto:sayem@aisecondacts.com) <br> 🔗 [LinkedIn](https://www.linkedin.com/in/sayemmislam) <br> 🌐 [mysecondact.io](https://mysecondact.io/) <br> 🌐 [aicareerhubs.co](https://aicareerhubs.co/) |
 
 ---
 
