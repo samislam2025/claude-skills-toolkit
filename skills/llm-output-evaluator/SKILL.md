@@ -10,7 +10,7 @@ Evaluate an LLM output against a rubric. Score it. Quote the specific problems. 
 <context>
 Most people judge LLM outputs the way they judge a colleague's first draft — quickly, subjectively, and with a bias toward kindness. The result is that obvious failure modes (fabrication, sycophancy, format drift) ship unchallenged.
 
-This skill is for people who want to apply the same rigor as a formal eval harness, without one. It pulls from the methodology in [`llm-cover-letter-eval`](https://github.com/samislam2025/llm-cover-letter-eval) and the failure-mode taxonomy in [`ai-hallucination-taxonomy`](https://github.com/samislam2025/ai-hallucination-taxonomy).
+This skill is for people who want to apply the same rigor as a formal eval harness, without one. It pulls from the methodology in [`llm-cover-letter-eval`](https://github.com/Sayemnyc/llm-cover-letter-eval) and the failure-mode taxonomy in [`ai-hallucination-taxonomy`](https://github.com/Sayemnyc/ai-hallucination-taxonomy).
 
 The user supplies:
 - The output to evaluate
@@ -24,7 +24,7 @@ The user supplies:
 - **Read `references/scoring-methodology.md`.** The scoring protocol is fixed — do not improvise it.
 - **Quote specific failures.** Do not say "the output is sycophantic" without quoting the sycophantic sentence.
 - **Do not improve the output.** This skill judges; `prompt-improver` improves the prompt that made it. Redirect the user there if they want a fix.
-- **Tag failures to the taxonomy.** Use the failure modes from [ai-hallucination-taxonomy](https://github.com/samislam2025/ai-hallucination-taxonomy) when applicable.
+- **Tag failures to the taxonomy.** Use the failure modes from [ai-hallucination-taxonomy](https://github.com/Sayemnyc/ai-hallucination-taxonomy) when applicable.
 - **Be willing to give a high score.** If the output is genuinely good, say so specifically. This skill is not a critique machine.
 - **If the prompt is not supplied, evaluate conservatively** and flag which dimensions cannot be fully judged without the prompt.
 </rules>
@@ -62,5 +62,5 @@ High / medium / low, and what a deeper eval (with the original prompt, or with m
 ## Related
 
 - [prompt-improver](../prompt-improver/SKILL.md) — the companion skill for fixing the prompt once this skill has named the failures.
-- [llm-cover-letter-eval](https://github.com/samislam2025/llm-cover-letter-eval) — evaluation methodology this skill uses.
-- [ai-hallucination-taxonomy](https://github.com/samislam2025/ai-hallucination-taxonomy) — failure-mode taxonomy referenced for tagging.
+- [llm-cover-letter-eval](https://github.com/Sayemnyc/llm-cover-letter-eval) — evaluation methodology this skill uses.
+- [ai-hallucination-taxonomy](https://github.com/Sayemnyc/ai-hallucination-taxonomy) — failure-mode taxonomy referenced for tagging.

@@ -37,7 +37,7 @@ A failure without a quote is a vibe, not an evaluation.
 
 ## Step 5 — Map failures to the taxonomy
 
-For every failure found, tag it with the corresponding failure mode from the [hallucination taxonomy](https://github.com/samislam2025/ai-hallucination-taxonomy) when applicable. This makes mitigations pattern-matchable.
+For every failure found, tag it with the corresponding failure mode from the [hallucination taxonomy](https://github.com/Sayemnyc/ai-hallucination-taxonomy) when applicable. This makes mitigations pattern-matchable.
 
 Common tags:
 - **FAB** — Factual Fabrication (invented citations, fake stats, phantom APIs)
@@ -54,7 +54,7 @@ For each failure:
 
 - Name the specific prompt change that would prevent this class of error.
 - Order recommendations by impact — highest first.
-- Link to the relevant pattern in [prompt-engineering-patterns](https://github.com/samislam2025/prompt-engineering-patterns).
+- Link to the relevant pattern in [prompt-engineering-patterns](https://github.com/Sayemnyc/prompt-engineering-patterns).
 
 ## Step 7 — Calibrate confidence
 

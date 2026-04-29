@@ -75,7 +75,7 @@ There are three ways to use any skill in this repo. Pick the one that fits your 
 
 If you have access to the [Skills feature](https://docs.anthropic.com/en/docs/skills) (Claude.ai Pro / Team / Enterprise), you can install skills directly:
 
-1. Clone this repo: `git clone https://github.com/samislam2025/claude-skills-toolkit.git`
+1. Clone this repo: `git clone https://github.com/Sayemnyc/claude-skills-toolkit.git`
 2. Point your Claude Skills directory at `skills/` — each subfolder is a complete skill.
 3. Claude will auto-route to the right skill based on the `description` field in the YAML frontmatter.
 
@@ -126,9 +126,9 @@ New skills welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the format, the q
 
 This toolkit is part of a three-repo portfolio on AI evaluation and prompt engineering:
 
-- 📚 [**ai-hallucination-taxonomy**](https://github.com/samislam2025/ai-hallucination-taxonomy) — a practitioner's field guide to LLM failure modes. Referenced by `llm-output-evaluator`.
-- 🧪 [**llm-cover-letter-eval**](https://github.com/samislam2025/llm-cover-letter-eval) — adversarial evaluation of LLM cover letter generation. Informs `cover-letter-writer`.
-- 🛠️ [**prompt-engineering-patterns**](https://github.com/samislam2025/prompt-engineering-patterns) — 20 production-tested prompt patterns. Used by `prompt-improver`.
+- 📚 [**ai-hallucination-taxonomy**](https://github.com/Sayemnyc/ai-hallucination-taxonomy) — a practitioner's field guide to LLM failure modes. Referenced by `llm-output-evaluator`.
+- 🧪 [**llm-cover-letter-eval**](https://github.com/Sayemnyc/llm-cover-letter-eval) — adversarial evaluation of LLM cover letter generation. Informs `cover-letter-writer`.
+- 🛠️ [**prompt-engineering-patterns**](https://github.com/Sayemnyc/prompt-engineering-patterns) — 20 production-tested prompt patterns. Used by `prompt-improver`.
 
 ---
 
@@ -136,7 +136,7 @@ This toolkit is part of a three-repo portfolio on AI evaluation and prompt engin
 
 |  |  |
 |:---:|:---|
-| <img src="https://github.com/samislam2025.png" width="150"/> | **Sayem Islam** <br> AI Evaluator & Prompt Specialist <br><br> 15 years of operations experience feeding a career in AI evaluation, prompt engineering, and building tools that make Claude actually useful for non-engineers. This repo is the practical half of that work — the skills I actually use, shaped so you can use them too. <br><br> 📧 [sayem@aisecondacts.com](mailto:sayem@aisecondacts.com) <br> 🔗 [LinkedIn](https://www.linkedin.com/in/sayemmislam) <br> 🌐 [mysecondact.io](https://mysecondact.io/) <br> 🌐 [aicareerhubs.co](https://aicareerhubs.co/) |
+| <img src="https://github.com/sayemnyc.png" width="150"/> | **Sayem Islam** <br> AI Evaluator & Prompt Specialist <br><br> 15 years of operations experience feeding a career in AI evaluation, prompt engineering, and building tools that make Claude actually useful for non-engineers. This repo is the practical half of that work — the skills I actually use, shaped so you can use them too. <br><br> 📧 [hello@sayemislam.com](mailto:hello@sayemislam.com) <br> 🌐 [sayemislam.com](https://sayemislam.com) <br> 🔗 [LinkedIn](https://www.linkedin.com/in/sayemmislam) <br> 🌐 [mysecondact.io](https://mysecondact.io/) |
 
 ---
 

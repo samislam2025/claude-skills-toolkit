@@ -10,7 +10,7 @@ Write a cover letter that a hiring manager will actually read past the first par
 <context>
 Cover letters get rejected for three reasons: generic opening, fabricated or padded claims, and tone that does not match the target company. Most LLM-written letters fail on at least two of the three.
 
-This skill sits on top of the evaluation methodology from [`llm-cover-letter-eval`](https://github.com/samislam2025/llm-cover-letter-eval) — specifically the adversarial rubric for fabrication, sycophancy, and tone drift. The output should be able to survive that rubric.
+This skill sits on top of the evaluation methodology from [`llm-cover-letter-eval`](https://github.com/Sayemnyc/llm-cover-letter-eval) — specifically the adversarial rubric for fabrication, sycophancy, and tone drift. The output should be able to survive that rubric.
 
 The user will supply some combination of:
 - Their resume (full or partial)
@@ -60,4 +60,4 @@ Produce the output in this structure:
 
 - [resume-evaluator](../resume-evaluator/SKILL.md) — run this first if the resume needs work before a letter is written.
 - [job-post-analyzer](../job-post-analyzer/SKILL.md) — decode the JD before drafting.
-- [llm-cover-letter-eval](https://github.com/samislam2025/llm-cover-letter-eval) — the methodology this skill is hardened against.
+- [llm-cover-letter-eval](https://github.com/Sayemnyc/llm-cover-letter-eval) — the methodology this skill is hardened against.

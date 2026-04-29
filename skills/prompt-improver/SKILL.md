@@ -10,7 +10,7 @@ Rewrite a user's prompt so it produces consistent, high-quality output in produc
 <context>
 Most "bad AI output" is bad prompt, not bad model. The same model that produced a flat generic answer will produce a specific, useful one with 3–5 targeted prompt changes.
 
-This skill draws directly from the methodology in [`prompt-engineering-patterns`](https://github.com/samislam2025/prompt-engineering-patterns) — the pattern library of 20 production-tested prompting patterns. Load `references/pattern-library-summary.md` before rewriting.
+This skill draws directly from the methodology in [`prompt-engineering-patterns`](https://github.com/Sayemnyc/prompt-engineering-patterns) — the pattern library of 20 production-tested prompting patterns. Load `references/pattern-library-summary.md` before rewriting.
 
 The user will supply:
 - Their current prompt
@@ -50,7 +50,7 @@ A tight side-by-side: original issue (quoted) vs. rewrite (quoted). 3–5 bullet
 One paragraph. Specifically: what about the output should be different after this rewrite, and what could still go wrong that the user should test for.
 
 **Further Reading**
-Link to relevant patterns in [`prompt-engineering-patterns`](https://github.com/samislam2025/prompt-engineering-patterns).
+Link to relevant patterns in [`prompt-engineering-patterns`](https://github.com/Sayemnyc/prompt-engineering-patterns).
 </output_format>
 
 ## References
@@ -59,5 +59,5 @@ Link to relevant patterns in [`prompt-engineering-patterns`](https://github.com/
 
 ## Related
 
-- [prompt-engineering-patterns](https://github.com/samislam2025/prompt-engineering-patterns) — the full pattern library this skill draws from.
+- [prompt-engineering-patterns](https://github.com/Sayemnyc/prompt-engineering-patterns) — the full pattern library this skill draws from.
 - [llm-output-evaluator](../llm-output-evaluator/SKILL.md) — the companion skill for evaluating the output the new prompt produces.

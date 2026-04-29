@@ -1,6 +1,6 @@
 # Prompt Pattern Library (Summary)
 
-Condensed catalog of the 20 patterns in [prompt-engineering-patterns](https://github.com/samislam2025/prompt-engineering-patterns). Use this to pick the right pattern for the diagnosis.
+Condensed catalog of the 20 patterns in [prompt-engineering-patterns](https://github.com/Sayemnyc/prompt-engineering-patterns). Use this to pick the right pattern for the diagnosis.
 
 ## Structural patterns
 

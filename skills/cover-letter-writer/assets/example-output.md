@@ -5,7 +5,7 @@
 ```
 Sayem Islam
 Brooklyn, NY
-sayem@aisecondacts.com
+hello@sayemislam.com
 
 [Hiring Manager Name — if known, otherwise "Hiring Team"]
 [Company]

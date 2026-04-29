@@ -49,7 +49,7 @@ No coding is required for Options 1 and 3 (Projects, inline). Option 2 (Skills f
 
 1. **Clone the repo:**
    ```bash
-   git clone https://github.com/samislam2025/claude-skills-toolkit.git
+   git clone https://github.com/Sayemnyc/claude-skills-toolkit.git
    ```
 
 2. **Point your skills directory at the clone.** Depending on your Claude setup:
